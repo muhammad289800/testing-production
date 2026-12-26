@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – Dezign By Deezle LLC</title>
+  <meta name="description" content="The story behind Dezign By Deezle LLC — custom clothing born from bold self-expression." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { gold: '#C9A84C', 'gold-light': '#E8C96B', 'dark': '#0A0A0A', 'dark-2': '#141414', 'dark-3': '#1E1E1E' },
+          fontFamily: { heading: ['Bebas Neue', 'sans-serif'], body: ['Inter', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body { overflow-x: hidden; max-width: 100vw; background: #0A0A0A; color: #F5F5F5; font-family: 'Inter', sans-serif; }
+    .gold-gradient { background: linear-gradient(135deg, #C9A84C 0%, #E8C96B 50%, #C9A84C 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .nav-link { position: relative; }
+    .nav-link::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: #C9A84C; transition: width 0.3s ease; }
+    .nav-link:hover::after { width: 100%; }
+    .btn-gold { background: linear-gradient(135deg, #C9A84C, #E8C96B); color: #0A0A0A; font-weight: 700; transition: all 0.3s ease; }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(201,168,76,0.4); }
+    .timeline-item::before { content: ''; position: absolute; left: -1px; top: 50%; width: 12px; height: 12px; background: #C9A84C; border-radius: 50%; transform: translate(-50%, -50%); }
+  </style>
+</head>
+<body class="bg-dark text-white">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-dark/90 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="/" class="flex flex-col leading-none">
+          <span class="font-heading text-2xl md:text-3xl tracking-widest text-white" style="font-family:'Bebas Neue',sans-serif">DEZIGN BY</span>
+          <span class="font-heading text-2xl md:text-3xl tracking-widest text-gold" style="font-family:'Bebas Neue',sans-serif">DEEZLE</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="/" class="nav-link text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors">Home</a>
+          <a href="/collections.html" class="nav-link text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors">Collections</a>
+          <a href="/about.html" class="nav-link text-sm uppercase tracking-widest text-gold">About</a>
+          <a href="/contact.html" class="nav-link text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors">Contact</a>
+        </nav>
+        <button id="menu-btn" class="md:hidden p-2 text-white/80 hover:text-gold">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/5 bg-dark-2">
+      <nav class="flex flex-col px-6 py-4 gap-4">
+        <a href="/" class="text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors py-2">Home</a>
+        <a href="/collections.html" class="text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors py-2">Collections</a>
+        <a href="/about.html" class="text-sm uppercase tracking-widest text-gold py-2">About</a>
+        <a href="/contact.html" class="text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="pt-32 pb-16 text-center bg-dark-2 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-5" style="background: radial-gradient(ellipse at center, #C9A84C 0%, transparent 70%);"></div>
+    <div class="relative">
+      <p class="text-gold text-xs uppercase tracking-[0.4em] mb-3">Who We Are</p>
+      <h1 class="font-heading text-6xl md:text-8xl text-white" style="font-family:'Bebas Neue',sans-serif">OUR STORY</h1>
+      <div class="w-16 h-px bg-gold mx-auto mt-6"></div>
+    </div>
+  </section>
+
+  <!-- MISSION SECTION -->
+  <section class="py-20 md:py-32 bg-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-gold text-xs uppercase tracking-[0.4em] mb-4">The Mission</p>
+          <h2 class="font-heading text-5xl md:text-6xl text-white mb-6 leading-none" style="font-family:'Bebas Neue',sans-serif">CLOTHES THAT SPEAK <br/>BEFORE YOU DO</h2>
+          <p class="text-white/60 leading-relaxed mb-5">
+            Dezign By Deezle LLC started with a simple belief: your clothing should say something. Not just a brand name on a tag — but a statement, a story, an identity that's entirely yours.
+          </p>
+          <p class="text-white/60 leading-relaxed mb-5">
+            We work directly with our customers to design pieces that fit their vision. No templates, no cookie-cutter designs. Every order is a collaboration between our creative team and you.
+          </p>
+          <p class="text-white/60 leading-relaxed">
+            Based in Texas with roots in Mississippi, Dezign By Deezle LLC is a legally registered limited liability company committed to quality, creativity, and community.
+          </p>
+        </div>
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Brand Story" class="w-full aspect-square object-cover" />
+          <div class="absolute -top-4 -left-4 w-24 h-24 border-2 border-gold hidden md:block"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="py-20 bg-dark-2">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <p class="text-gold text-xs uppercase tracking-[0.4em] mb-3">What Drives Us</p>
+        <h2 class="font-heading text-5xl md:text-6xl text-white" style="font-family:'Bebas Neue',sans-serif">OUR VALUES</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 border border-white/5 hover:border-gold/30 transition-colors">
+          <div class="text-gold text-4xl mb-4" style="font-family:'Bebas Neue',sans-serif">01</div>
+          <h3 class="font-heading text-2xl text-white mb-3" style="font-family:'Bebas Neue',sans-serif">BOLD CREATIVITY</h3>
+          <p class="text-white/50 leading-relaxed text-sm">We don't do ordinary. Every design is crafted to push boundaries and make a statement. If it blends in, it's not Deezle.</p>
+        </div>
+        <div class="p-8 border border-white/5 hover:border-gold/30 transition-colors">
+          <div class="text-gold text-4xl mb-4" style="font-family:'Bebas Neue',sans-serif">02</div>
+          <h3 class="font-heading text-2xl text-white mb-3" style="font-family:'Bebas Neue',sans-serif">REAL QUALITY</h3>
+          <p class="text-white/50 leading-relaxed text-sm">We use premium fabrics and printing methods because custom doesn't mean compromise. Your investment deserves to last.</p>
+        </div>
+        <div class="p-8 border border-white/5 hover:border-gold/30 transition-colors">
+          <div class="text-gold text-4xl mb-4" style="font-family:'Bebas Neue',sans-serif">03</div>
+          <h3 class="font-heading text-2xl text-white mb-3" style="font-family:'Bebas Neue',sans-serif">YOUR VISION FIRST</h3>
+          <p class="text-white/50 leading-relaxed text-sm">This isn't about us — it's about bringing YOUR idea to life. We listen, we collaborate, and we deliver exactly what you imagined.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPANY INFO -->
+  <section class="py-20 bg-dark">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-gold text-xs uppercase tracking-[0.4em] mb-4">The Company</p>
+      <h2 class="font-heading text-5xl md:text-6xl text-white mb-8" style="font-family:'Bebas Neue',sans-serif">DEZIGN BY DEEZLE LLC</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+        <div class="p-6 bg-dark-2 border border-white/5">
+          <h4 class="text-gold text-xs uppercase tracking-widest mb-3">Legal Information</h4>
+          <p class="text-white/60 text-sm mb-2">Entity: Dezign By Deezle LLC</p>
+          <p class="text-white/60 text-sm mb-2">State: Mississippi</p>
+          <p class="text-white/60 text-sm mb-2">LLC ID: #1541711</p>
+          <p class="text-white/60 text-sm mb-2">Filed: April 12, 2026</p>
+          <p class="text-white/60 text-sm">Industry: Clothing & Accessories (NAICS 458110)</p>
+        </div>
+        <div class="p-6 bg-dark-2 border border-white/5">
+          <h4 class="text-gold text-xs uppercase tracking-widest mb-3">Contact</h4>
+          <p class="text-white/60 text-sm mb-2">Texas, USA</p>
+          <p class="text-white/60 text-sm mb-2">dezignbydeezle.store</p>
+          <p class="text-white/60 text-sm">Allmyeinforms1209@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-dark-2 text-center">
+    <div class="max-w-2xl mx-auto px-4">
+      <h2 class="font-heading text-5xl text-white mb-6" style="font-family:'Bebas Neue',sans-serif">READY TO CREATE<br/><span class="gold-gradient">SOMETHING BOLD?</span></h2>
+      <a href="/contact.html" class="btn-gold inline-block px-10 py-4 font-heading text-xl tracking-widest uppercase" style="font-family:'Bebas Neue',sans-serif">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark-2 border-t border-white/5 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <span class="font-heading text-xl text-white tracking-widest" style="font-family:'Bebas Neue',sans-serif">DEZIGN BY DEEZLE LLC</span>
+      <nav class="flex gap-6">
+        <a href="/" class="text-white/40 hover:text-gold text-sm transition-colors">Home</a>
+        <a href="/collections.html" class="text-white/40 hover:text-gold text-sm transition-colors">Collections</a>
+        <a href="/about.html" class="text-gold text-sm">About</a>
+        <a href="/contact.html" class="text-white/40 hover:text-gold text-sm transition-colors">Contact</a>
+      </nav>
+      <p class="text-white/20 text-xs">© 2026 Dezign By Deezle LLC</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

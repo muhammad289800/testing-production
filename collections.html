@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections – Dezign By Deezle</title>
+  <meta name="description" content="Browse all custom clothing collections from Dezign By Deezle LLC — tees, hoodies, accessories and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { gold: '#C9A84C', 'gold-light': '#E8C96B', 'dark': '#0A0A0A', 'dark-2': '#141414', 'dark-3': '#1E1E1E' },
+          fontFamily: { heading: ['Bebas Neue', 'sans-serif'], body: ['Inter', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body { overflow-x: hidden; max-width: 100vw; background: #0A0A0A; color: #F5F5F5; font-family: 'Inter', sans-serif; }
+    .gold-gradient { background: linear-gradient(135deg, #C9A84C 0%, #E8C96B 50%, #C9A84C 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .nav-link::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: #C9A84C; transition: width 0.3s ease; }
+    .nav-link:hover::after { width: 100%; }
+    .nav-link { position: relative; }
+    .btn-gold { background: linear-gradient(135deg, #C9A84C, #E8C96B); color: #0A0A0A; font-weight: 700; letter-spacing: 0.1em; transition: all 0.3s ease; }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(201,168,76,0.4); }
+    .product-card:hover img { transform: scale(1.05); }
+    .product-card img { transition: transform 0.5s ease; }
+  </style>
+</head>
+<body class="bg-dark text-white">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-dark/90 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="/" class="flex flex-col leading-none">
+          <span class="font-heading text-2xl md:text-3xl tracking-widest text-white" style="font-family:'Bebas Neue',sans-serif">DEZIGN BY</span>
+          <span class="font-heading text-2xl md:text-3xl tracking-widest text-gold" style="font-family:'Bebas Neue',sans-serif">DEEZLE</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="/" class="nav-link text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors">Home</a>
+          <a href="/collections.html" class="nav-link text-sm uppercase tracking-widest text-gold">Collections</a>
+          <a href="/about.html" class="nav-link text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors">About</a>
+          <a href="/contact.html" class="nav-link text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors">Contact</a>
+        </nav>
+        <button id="menu-btn" class="md:hidden p-2 text-white/80 hover:text-gold">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/5 bg-dark-2">
+      <nav class="flex flex-col px-6 py-4 gap-4">
+        <a href="/" class="text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors py-2">Home</a>
+        <a href="/collections.html" class="text-sm uppercase tracking-widest text-gold py-2">Collections</a>
+        <a href="/about.html" class="text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors py-2">About</a>
+        <a href="/contact.html" class="text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="pt-32 pb-16 bg-dark-2 text-center">
+    <p class="text-gold text-xs uppercase tracking-[0.4em] mb-3">What We Make</p>
+    <h1 class="font-heading text-6xl md:text-8xl text-white" style="font-family:'Bebas Neue',sans-serif">COLLECTIONS</h1>
+    <div class="w-16 h-px bg-gold mx-auto mt-6"></div>
+  </section>
+
+  <!-- FILTER TABS -->
+  <section class="bg-dark sticky top-16 md:top-20 z-30 border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex gap-6 md:gap-10 overflow-x-auto py-4 scrollbar-hide">
+        <button class="filter-btn active text-sm uppercase tracking-widest text-gold border-b-2 border-gold pb-1 whitespace-nowrap" data-filter="all">All</button>
+        <button class="filter-btn text-sm uppercase tracking-widest text-white/50 hover:text-gold pb-1 whitespace-nowrap" data-filter="tees">Custom Tees</button>
+        <button class="filter-btn text-sm uppercase tracking-widest text-white/50 hover:text-gold pb-1 whitespace-nowrap" data-filter="hoodies">Hoodies</button>
+        <button class="filter-btn text-sm uppercase tracking-widest text-white/50 hover:text-gold pb-1 whitespace-nowrap" data-filter="accessories">Accessories</button>
+        <button class="filter-btn text-sm uppercase tracking-widest text-white/50 hover:text-gold pb-1 whitespace-nowrap" data-filter="limited">Limited Drops</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS GRID -->
+  <section class="py-16 bg-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8" id="products-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card group cursor-pointer" data-category="tees">
+          <div class="overflow-hidden aspect-[3/4] bg-dark-3 mb-4">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80" alt="Custom Graphic Tee" class="w-full h-full object-cover" />
+          </div>
+          <h3 class="font-heading text-2xl text-white mb-1" style="font-family:'Bebas Neue',sans-serif">CUSTOM GRAPHIC TEE</h3>
+          <p class="text-white/40 text-sm mb-2">Custom Tees · Starting from</p>
+          <p class="text-gold font-heading text-xl" style="font-family:'Bebas Neue',sans-serif">CONTACT FOR QUOTE</p>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card group cursor-pointer" data-category="hoodies">
+          <div class="overflow-hidden aspect-[3/4] bg-dark-3 mb-4">
+            <img src="https://images.unsplash.com/photo-1556821840-3a63f15232d0?w=600&q=80" alt="Custom Embroidered Hoodie" class="w-full h-full object-cover" />
+          </div>
+          <h3 class="font-heading text-2xl text-white mb-1" style="font-family:'Bebas Neue',sans-serif">EMBROIDERED HOODIE</h3>
+          <p class="text-white/40 text-sm mb-2">Hoodies · Starting from</p>
+          <p class="text-gold font-heading text-xl" style="font-family:'Bebas Neue',sans-serif">CONTACT FOR QUOTE</p>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card group cursor-pointer" data-category="accessories">
+          <div class="overflow-hidden aspect-[3/4] bg-dark-3 mb-4">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" alt="Custom Caps" class="w-full h-full object-cover" />
+          </div>
+          <h3 class="font-heading text-2xl text-white mb-1" style="font-family:'Bebas Neue',sans-serif">CUSTOM CAPS</h3>
+          <p class="text-white/40 text-sm mb-2">Accessories · Starting from</p>
+          <p class="text-gold font-heading text-xl" style="font-family:'Bebas Neue',sans-serif">CONTACT FOR QUOTE</p>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card group cursor-pointer" data-category="limited">
+          <div class="overflow-hidden aspect-[3/4] bg-dark-3 mb-4 relative">
+            <img src="https://images.unsplash.com/photo-1619603364726-7ede4895a3bd?w=600&q=80" alt="Limited Drop Tee" class="w-full h-full object-cover" />
+            <span class="absolute top-3 right-3 bg-gold text-dark text-xs font-heading px-2 py-1 tracking-widest uppercase" style="font-family:'Bebas Neue',sans-serif">Limited</span>
+          </div>
+          <h3 class="font-heading text-2xl text-white mb-1" style="font-family:'Bebas Neue',sans-serif">SIGNATURE DROP TEE</h3>
+          <p class="text-white/40 text-sm mb-2">Limited Drops · Exclusive</p>
+          <p class="text-gold font-heading text-xl" style="font-family:'Bebas Neue',sans-serif">CONTACT FOR QUOTE</p>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card group cursor-pointer" data-category="tees">
+          <div class="overflow-hidden aspect-[3/4] bg-dark-3 mb-4">
+            <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600&q=80" alt="Vintage Wash Tee" class="w-full h-full object-cover" />
+          </div>
+          <h3 class="font-heading text-2xl text-white mb-1" style="font-family:'Bebas Neue',sans-serif">VINTAGE WASH TEE</h3>
+          <p class="text-white/40 text-sm mb-2">Custom Tees · Starting from</p>
+          <p class="text-gold font-heading text-xl" style="font-family:'Bebas Neue',sans-serif">CONTACT FOR QUOTE</p>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card group cursor-pointer" data-category="hoodies">
+          <div class="overflow-hidden aspect-[3/4] bg-dark-3 mb-4">
+            <img src="https://images.unsplash.com/photo-1565693413579-8ff3fdc1b03b?w=600&q=80" alt="Zip-Up Hoodie" class="w-full h-full object-cover" />
+          </div>
+          <h3 class="font-heading text-2xl text-white mb-1" style="font-family:'Bebas Neue',sans-serif">ZIP-UP HOODIE</h3>
+          <p class="text-white/40 text-sm mb-2">Hoodies · Starting from</p>
+          <p class="text-gold font-heading text-xl" style="font-family:'Bebas Neue',sans-serif">CONTACT FOR QUOTE</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOM ORDER CTA -->
+  <section class="py-20 bg-dark-2 text-center">
+    <div class="max-w-2xl mx-auto px-4">
+      <p class="text-gold text-xs uppercase tracking-[0.4em] mb-4">Don't See What You Want?</p>
+      <h2 class="font-heading text-5xl md:text-6xl text-white mb-6" style="font-family:'Bebas Neue',sans-serif">WE BUILD IT CUSTOM</h2>
+      <p class="text-white/50 mb-8 leading-relaxed">Every piece we make is custom. Tell us your vision — your design, your colors, your message. We'll bring it to life.</p>
+      <a href="/contact.html" class="btn-gold inline-block px-10 py-4 font-heading text-xl tracking-widest uppercase" style="font-family:'Bebas Neue',sans-serif">
+        Request Custom Order
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark-2 border-t border-white/5 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <span class="font-heading text-xl text-white tracking-widest" style="font-family:'Bebas Neue',sans-serif">DEZIGN BY DEEZLE LLC</span>
+      <nav class="flex gap-6">
+        <a href="/" class="text-white/40 hover:text-gold text-sm transition-colors">Home</a>
+        <a href="/collections.html" class="text-gold text-sm">Collections</a>
+        <a href="/about.html" class="text-white/40 hover:text-gold text-sm transition-colors">About</a>
+        <a href="/contact.html" class="text-white/40 hover:text-gold text-sm transition-colors">Contact</a>
+      </nav>
+      <p class="text-white/20 text-xs">© 2026 Dezign By Deezle LLC</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    // Filter functionality
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => { b.classList.remove('active', 'text-gold', 'border-b-2', 'border-gold'); b.classList.add('text-white/50'); });
+        btn.classList.add('active', 'text-gold', 'border-b-2', 'border-gold'); btn.classList.remove('text-white/50');
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.product-card').forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) { card.style.display = ''; } else { card.style.display = 'none'; }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Dezign By Deezle LLC</title>
+  <meta name="description" content="Contact Dezign By Deezle LLC to start your custom clothing order." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { gold: '#C9A84C', 'gold-light': '#E8C96B', 'dark': '#0A0A0A', 'dark-2': '#141414', 'dark-3': '#1E1E1E' },
+          fontFamily: { heading: ['Bebas Neue', 'sans-serif'], body: ['Inter', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    html, body { overflow-x: hidden; max-width: 100vw; background: #0A0A0A; color: #F5F5F5; font-family: 'Inter', sans-serif; }
+    .gold-gradient { background: linear-gradient(135deg, #C9A84C 0%, #E8C96B 50%, #C9A84C 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .nav-link { position: relative; }
+    .nav-link::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: #C9A84C; transition: width 0.3s ease; }
+    .nav-link:hover::after { width: 100%; }
+    .btn-gold { background: linear-gradient(135deg, #C9A84C, #E8C96B); color: #0A0A0A; font-weight: 700; transition: all 0.3s ease; }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(201,168,76,0.4); }
+    .form-input { background: #141414; border: 1px solid rgba(255,255,255,0.1); color: #F5F5F5; padding: 12px 16px; width: 100%; transition: border-color 0.3s ease; outline: none; }
+    .form-input:focus { border-color: #C9A84C; }
+    .form-input::placeholder { color: rgba(255,255,255,0.3); }
+  </style>
+</head>
+<body class="bg-dark text-white">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-dark/90 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="/" class="flex flex-col leading-none">
+          <span class="font-heading text-2xl md:text-3xl tracking-widest text-white" style="font-family:'Bebas Neue',sans-serif">DEZIGN BY</span>
+          <span class="font-heading text-2xl md:text-3xl tracking-widest text-gold" style="font-family:'Bebas Neue',sans-serif">DEEZLE</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="/" class="nav-link text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors">Home</a>
+          <a href="/collections.html" class="nav-link text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors">Collections</a>
+          <a href="/about.html" class="nav-link text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors">About</a>
+          <a href="/contact.html" class="nav-link text-sm uppercase tracking-widest text-gold">Contact</a>
+        </nav>
+        <button id="menu-btn" class="md:hidden p-2 text-white/80 hover:text-gold">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/5 bg-dark-2">
+      <nav class="flex flex-col px-6 py-4 gap-4">
+        <a href="/" class="text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors py-2">Home</a>
+        <a href="/collections.html" class="text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors py-2">Collections</a>
+        <a href="/about.html" class="text-sm uppercase tracking-widest text-white/80 hover:text-gold transition-colors py-2">About</a>
+        <a href="/contact.html" class="text-sm uppercase tracking-widest text-gold py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="pt-32 pb-16 text-center bg-dark-2 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-5" style="background: radial-gradient(ellipse at center, #C9A84C 0%, transparent 70%);"></div>
+    <div class="relative">
+      <p class="text-gold text-xs uppercase tracking-[0.4em] mb-3">Let's Build Together</p>
+      <h1 class="font-heading text-6xl md:text-8xl text-white" style="font-family:'Bebas Neue',sans-serif">CONTACT US</h1>
+      <div class="w-16 h-px bg-gold mx-auto mt-6"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT CONTENT -->
+  <section class="py-20 bg-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+        <!-- Contact Info -->
+        <div>
+          <h2 class="font-heading text-4xl text-white mb-6" style="font-family:'Bebas Neue',sans-serif">START YOUR <span class="gold-gradient">CUSTOM ORDER</span></h2>
+          <p class="text-white/60 leading-relaxed mb-8">
+            Ready to create something that's uniquely yours? Fill out the form or reach out directly. We'll get back to you within 24 hours with a quote and next steps.
+          </p>
+
+          <div class="space-y-6 mb-8">
+            <div class="flex items-start gap-4">
+              <div class="w-8 h-8 border border-gold/40 flex items-center justify-center flex-shrink-0 mt-1">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-white/40 text-xs uppercase tracking-widest mb-1">Email</p>
+                <p class="text-white">Allmyeinforms1209@gmail.com</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-8 h-8 border border-gold/40 flex items-center justify-center flex-shrink-0 mt-1">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-white/40 text-xs uppercase tracking-widest mb-1">Location</p>
+                <p class="text-white">Texas, USA</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-8 h-8 border border-gold/40 flex items-center justify-center flex-shrink-0 mt-1">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-white/40 text-xs uppercase tracking-widest mb-1">Response Time</p>
+                <p class="text-white">Within 24 hours</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Process -->
+          <div class="border-t border-white/5 pt-8">
+            <h3 class="font-heading text-2xl text-white mb-5" style="font-family:'Bebas Neue',sans-serif">HOW IT WORKS</h3>
+            <div class="space-y-4">
+              <div class="flex items-center gap-4">
+                <span class="font-heading text-gold text-xl w-8 flex-shrink-0" style="font-family:'Bebas Neue',sans-serif">01</span>
+                <p class="text-white/60 text-sm">Send us your concept, colors, and quantity</p>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="font-heading text-gold text-xl w-8 flex-shrink-0" style="font-family:'Bebas Neue',sans-serif">02</span>
+                <p class="text-white/60 text-sm">We send a quote and design mockup within 24h</p>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="font-heading text-gold text-xl w-8 flex-shrink-0" style="font-family:'Bebas Neue',sans-serif">03</span>
+                <p class="text-white/60 text-sm">Approve the design and we start production</p>
+              </div>
+              <div class="flex items-center gap-4">
+                <span class="font-heading text-gold text-xl w-8 flex-shrink-0" style="font-family:'Bebas Neue',sans-serif">04</span>
+                <p class="text-white/60 text-sm">Receive your custom pieces, ready to wear</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div>
+          <form id="contact-form" class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="text-white/40 text-xs uppercase tracking-widest block mb-2">First Name *</label>
+                <input type="text" name="first_name" required class="form-input" placeholder="Your first name" />
+              </div>
+              <div>
+                <label class="text-white/40 text-xs uppercase tracking-widest block mb-2">Last Name *</label>
+                <input type="text" name="last_name" required class="form-input" placeholder="Your last name" />
+              </div>
+            </div>
+            <div>
+              <label class="text-white/40 text-xs uppercase tracking-widest block mb-2">Email *</label>
+              <input type="email" name="email" required class="form-input" placeholder="your@email.com" />
+            </div>
+            <div>
+              <label class="text-white/40 text-xs uppercase tracking-widest block mb-2">Order Type</label>
+              <select name="order_type" class="form-input">
+                <option value="" disabled selected>Select a category...</option>
+                <option value="custom-tee">Custom Tees</option>
+                <option value="hoodies">Hoodies</option>
+                <option value="accessories">Accessories</option>
+                <option value="bulk">Bulk / Group Order</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label class="text-white/40 text-xs uppercase tracking-widest block mb-2">Quantity</label>
+              <input type="number" name="quantity" min="1" class="form-input" placeholder="How many pieces?" />
+            </div>
+            <div>
+              <label class="text-white/40 text-xs uppercase tracking-widest block mb-2">Your Vision *</label>
+              <textarea name="message" required rows="5" class="form-input resize-none" placeholder="Describe your design idea — colors, text, graphics, style..."></textarea>
+            </div>
+            <button type="submit" class="btn-gold w-full py-4 font-heading text-xl tracking-widest uppercase" style="font-family:'Bebas Neue',sans-serif">
+              Send My Request
+            </button>
+            <p id="form-msg" class="text-center text-sm hidden"></p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark-2 border-t border-white/5 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <span class="font-heading text-xl text-white tracking-widest" style="font-family:'Bebas Neue',sans-serif">DEZIGN BY DEEZLE LLC</span>
+      <nav class="flex gap-6">
+        <a href="/" class="text-white/40 hover:text-gold text-sm transition-colors">Home</a>
+        <a href="/collections.html" class="text-white/40 hover:text-gold text-sm transition-colors">Collections</a>
+        <a href="/about.html" class="text-white/40 hover:text-gold text-sm transition-colors">About</a>
+        <a href="/contact.html" class="text-gold text-sm">Contact</a>
+      </nav>
+      <p class="text-white/20 text-xs">© 2026 Dezign By Deezle LLC</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      btn.textContent = 'SENDING...';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = 'MESSAGE SENT ✓';
+        btn.style.background = 'linear-gradient(135deg, #2d6a4f, #40916c)';
+        const msg = document.getElementById('form-msg');
+        msg.textContent = "Thank you! We'll be in touch within 24 hours.";
+        msg.classList.remove('hidden');
+        msg.classList.add('text-green-400');
+        this.reset();
+      }, 1200);
+    });
+  </script>
+</body>
+</html>
